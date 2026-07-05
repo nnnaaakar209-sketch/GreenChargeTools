@@ -1,0 +1,21 @@
+Package: GreenChargeTools
+Type: Package
+Title: Tools for EV Charging Data Analysis
+Version: 0.1.0
+Authors@R: 
+    person(
+        "Karlina", "",
+        email = "nnnaaa.kar.209@gmail.com",
+        role = c("aut", "cre")
+    )
+Description: 
+    This package provides functions to analyze electric vehicle charging station data,
+    including energy monitoring, charger utilization calculation, and energy consumption prediction.
+License: MIT
+Encoding: UTF-8
+LazyData: true
+Imports: ggplot2, dplyr
+RoxygenNote: 7.3.3
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
