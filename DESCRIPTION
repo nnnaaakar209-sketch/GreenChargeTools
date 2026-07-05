@@ -11,10 +11,9 @@ Authors@R:
 Description: 
     This package provides functions to analyze electric vehicle charging station data,
     including energy monitoring, charger utilization calculation, and energy consumption prediction.
-License: MIT
+License: MIT + file LICENSE
 Encoding: UTF-8
 LazyData: true
-Imports: ggplot2, dplyr
 RoxygenNote: 7.3.3
 Suggests: 
     testthat (>= 3.0.0)

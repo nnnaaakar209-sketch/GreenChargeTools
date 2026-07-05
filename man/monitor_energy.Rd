@@ -10,8 +10,8 @@ monitor_energy(energy_vector)
 \item{energy_vector}{Numeric vector}
 }
 \value{
-Total energi
+Total energy
 }
 \description{
-Menghitung total konsumsi energi.
+Monitor Total Energy
 }
